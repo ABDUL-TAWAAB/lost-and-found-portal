@@ -31,12 +31,12 @@ if (!isset($base_path)) {
             <div class="footer-contact">
                 <h4>Support & Help</h4>
                 <p><i class="fas fa-map-marker-alt"></i> Campus Security Office, Block C</p>
-                <p><i class="fas fa-envelope"></i> lostfound@school.edu</p>
+                <p><i class="fas fa-envelope"></i> lostandfoundportal2027@gmail.com.com</p>
                 <p><i class="fas fa-phone-alt"></i> +23353-1691-093 Developer</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; <?php echo date("Y"); ?> School Lost & Found Portal. Built for Academic Project Defense.</p>
+            <p>&copy; <?php echo date("Y"); ?> School Lost & Found Portal.</p>
         </div>
     </footer>
 

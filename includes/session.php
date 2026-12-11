@@ -7,7 +7,7 @@
 
 // Project base URL.
 // Change this if your project folder has a different name.
-define('PROJECT_BASE', '/School-Lost-found-portal');
+define('PROJECT_BASE', '/lost-and-found-portal');
 // Session security configuration.
 if (session_status() === PHP_SESSION_NONE) {
 

@@ -151,16 +151,16 @@ function get_dashboard_url($role) {
     switch ($role) {
 
         case 'student':
-            return '/School-Lost-found-portal/student/dashboard.php';
+            return '/lost-and-found-portal/student/dashboard.php';
 
         case 'staff':
-            return '/School-Lost-found-portal/staff/dashboard.php';
+            return '/lost-and-found-portal/staff/dashboard.php';
 
         case 'admin':
-            return '/School-Lost-found-portal/admin/dashboard.php';
+            return '/lost-and-found-portal/admin/dashboard.php';
 
         default:
-            return '/School-Lost-found-portal/index.php';
+            return '/lost-and-found-portal/index.php';
     }
 }
 

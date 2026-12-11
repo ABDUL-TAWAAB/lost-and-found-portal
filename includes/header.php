@@ -7,7 +7,7 @@
 
 // Ensure the project base URL is available.
 if (!defined('PROJECT_BASE')) {
-    define('PROJECT_BASE', '/School-Lost-found-portal');
+    define('PROJECT_BASE', '/lost-and-found-portal');
 }
 
 $app_base = PROJECT_BASE;
@@ -70,7 +70,7 @@ if ($is_logged_in) {
         rel="stylesheet"
         href="<?php echo $app_base; ?>/assets/css/style.css?v=<?php echo filemtime(__DIR__ . '/../assets/css/style.css'); ?>"
     >
-    <link rel="icon" type="image/png" href="/School-Lost-found-portal/favicon.png">
+    <link rel="icon" type="image/png" href="<?php echo $app_base; ?>/favicon.png">
 </head>
 <body>
     <!-- =====================================================
